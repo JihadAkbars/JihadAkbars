@@ -14,5 +14,3 @@ Hi, I'm Jihad Akbar 👋<br><br>I’m a passionate Web Developer from Indonesia.
 
 ---
 [![](https://visitcount.itsvg.in/api?id=JihadAkbars&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
